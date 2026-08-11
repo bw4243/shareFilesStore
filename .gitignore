@@ -1,0 +1,8 @@
+# 敏感凭据 — 含明文密码, 绝不提交
+config.json
+
+# 本地缓存 / 临时文件
+__pycache__/
+*.pyc
+.quant_fs/
+.local_cache/
